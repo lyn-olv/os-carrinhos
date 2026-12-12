@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #101b2d;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #e63946, #f4a261);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    color: #ffffff;
+    font-size: 2.5em;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+header p {
+    color: #fff4d6;
+    font-size: 1.1em;
+}
+
+main {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: #1d2d44;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    border-left: 5px solid #f4a261;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    color: #ffca3a;
+    border-bottom: 2px solid #e63946;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #ffca3a;
+    font-size: 2em;
+    text-align: center;
+}
+
+.poster {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 12px;
+    border: 4px solid #ffca3a;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+strong {
+    color: #ffca3a;
+}
+
+ul li::marker {
+    color: #e63946;
+}
+
+ol li::marker {
+    color: #ffca3a;
+    font-weight: bold;
+}
+
+a {
+    display: inline-block;
+    background-color: #e63946;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    background-color: #f4a261;
+    color: #101b2d;
+}
+
+footer {
+    background-color: #080f1c;
+    color: #cccccc;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
